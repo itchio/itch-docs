@@ -27,6 +27,3 @@ Deployment happens automatically via GitHub Actions (`.github/workflows/docs.yml
 The primary docs displayed at `https://itch.io/docs/itch/` are proxied from
 the GitHub Pages deployment. To update, push to the `master` branch.
 
-Create tags for substantial versions of the app and book to preserve older
-versions for reference.
-
