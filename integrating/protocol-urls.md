@@ -75,6 +75,16 @@ Steam at the game's own executable. A `direct` request is ignored for
 games without a suitable executable. Nothing is written to Steam until the
 user saves, and Steam has to be closed at that point.
 
+### Add a game to collections
+
+```
+itch://game-collections?game_id=<game id>
+```
+
+Opens the [Collections](../using/collections.md) dialog for the given game,
+letting the user add it to or remove it from their collections, or create a
+new collection for it. Nothing is changed until the user saves.
+
 ## Navigation URLs
 
 Any other `itch://` URL opens the matching page inside the app. The useful
